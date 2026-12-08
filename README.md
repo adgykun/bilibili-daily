@@ -115,6 +115,26 @@ python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().d
 
 **再点一次 Run workflow**：应全部跳过、不再下载、不再推送（幂等）。
 
+## 首轮验收（限量试跑）
+
+首次接入建议先做一次「限量试跑」：用小成本把 Cookie 续期、WebDAV 上传、yutto 下载、飞书推送整条链路验证一遍，再进行全量备份。
+
+在仓库 **Variables**（Settings → Secrets and variables → Actions → Variables）里临时设置以下组合：
+
+| 变量 | 试跑值 | 作用 |
+|---|---|---|
+| `FIRST_RUN_SEED_ONLY` | `0` | 关闭「首轮只建基线、不下载」，让首轮真正下载视频 |
+| `MAX_PER_RUN` | `1` | 本轮最多只处理 1 个投稿 |
+| `MAX_BYTES_PER_RUN` | `524288000` | 单轮下载上限 500MB，控制流量 |
+
+保存后到 Actions → `bilibili-daily` → **Run workflow**，确认：
+
+- 网盘出现 `bilibili/UP主昵称/` 目录与 1 个视频（含同名 `.xml` 弹幕，以及封面、头像）；
+- 飞书收到战报；
+- 紧接着再点一次 **Run workflow**：应全部跳过、不下载、不推送（幂等）。
+
+验收通过后，把 `FIRST_RUN_SEED_ONLY` 改回 `1`（恢复「首轮只建基线」的正常策略），并将 `MAX_PER_RUN`、`MAX_BYTES_PER_RUN` 按需调大或删除（删除后即使用默认值 30 / 2GB）。
+
 ## 网盘目录结构
 
 ```text
