@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+*.tmp
+auth.toml
+*.enc
+panel.log
+.pytest_cache/

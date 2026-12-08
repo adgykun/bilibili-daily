@@ -1,0 +1,67 @@
+name: bilibili-daily
+
+on:
+  schedule:
+    # GitHub cron 使用 UTC 时间；下列表达式已按北京时间(+8) 换算好：
+    #   UTC 22:17 = 北京 次日 06:17
+    #   UTC 02:23 = 北京 当日 10:23
+    #   UTC 10:37 = 北京 当日 18:37
+    - cron: '17 22 * * *'
+    - cron: '23 2 * * *'
+    - cron: '37 10 * * *'
+  workflow_dispatch:
+    inputs:
+      max:
+        description: '本轮最多处理的新投稿数'
+        required: false
+        default: '30'
+
+# 固定并发组 + 不取消进行中的任务：cron 与 SCF 触发不会重叠双跑，
+# 避免同一时刻两个运行同时刷新 Cookie 导致 refresh_token 互踩。
+concurrency:
+  group: bilibili-daily
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 安装依赖
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: 校验 ffmpeg
+        run: |
+          if ! ffmpeg -version; then
+            echo "::error::运行环境缺少 ffmpeg，yutto 无法合并音视频，已 fail-fast"
+            exit 1
+          fi
+          ffmpeg -version | head -n 1
+      - name: 执行备份
+        env:
+          BILI_COOKIE: ${{ secrets.BILI_COOKIE }}
+          BILI_REFRESH_TOKEN: ${{ secrets.BILI_REFRESH_TOKEN }}
+          CRED_KEY: ${{ secrets.CRED_KEY }}
+          BILI_URL: ${{ vars.BILI_URL || secrets.BILI_URL }}
+          WEBDAV_URL: ${{ secrets.WEBDAV_URL }}
+          WEBDAV_USER: ${{ secrets.WEBDAV_USER }}
+          WEBDAV_PASS: ${{ secrets.WEBDAV_PASS }}
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          MAX_PER_RUN: ${{ github.event.inputs.max || vars.MAX_PER_RUN || '30' }}
+          MAX_BYTES_PER_RUN: ${{ vars.MAX_BYTES_PER_RUN || '2147483648' }}
+        run: python main.py
+      - name: 提交历史记录
+        if: always()
+        run: |
+          git config user.name "bilibili-bot"
+          git config user.email "bot@noreply.github.com"
+          git add history.json
+          git diff --cached --quiet || git commit -m "chore: 更新备份历史记录"
+          git push || true
