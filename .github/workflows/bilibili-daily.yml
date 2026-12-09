@@ -60,6 +60,10 @@ jobs:
           MAX_BYTES_PER_RUN: ${{ vars.MAX_BYTES_PER_RUN || '2147483648' }}
           FETCH_SEASONS: ${{ vars.FETCH_SEASONS || '1' }}
           SEASON_MAX_PAGES: ${{ vars.SEASON_MAX_PAGES || '20' }}
+          FIRST_RUN_SEED_ONLY: ${{ vars.FIRST_RUN_SEED_ONLY || '1' }}
+          RECENT_DAYS: ${{ vars.RECENT_DAYS || '30' }}
+          PAGE_LIMIT: ${{ vars.PAGE_LIMIT || '20' }}
+          INVALID_SAMPLE: ${{ vars.INVALID_SAMPLE || '10' }}
         run: python main.py
       - name: 提交历史记录
         if: always()
