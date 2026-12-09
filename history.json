@@ -11,10 +11,11 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-12-07",
-    "status": "queued",
+    "status": "failed",
     "parts": 0,
     "added_at": "2026-12-09 09:48:30",
-    "fail_count": 0
+    "fail_count": 1,
+    "fail_kind": "other"
   },
   "BV17F1dzSE2i": {
     "bvid": "BV17F1dzSE2i",
