@@ -11,11 +11,10 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-12-07",
-    "status": "failed",
+    "status": "queued",
     "parts": 0,
     "added_at": "2026-12-09 09:48:30",
-    "fail_count": 1,
-    "fail_kind": "other"
+    "fail_count": 0
   },
   "BV17F1dzSE2i": {
     "bvid": "BV17F1dzSE2i",
@@ -23,11 +22,10 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-11-30",
-    "status": "skipped",
+    "status": "queued",
     "parts": 0,
     "added_at": "2026-12-09 09:48:30",
-    "fail_count": 0,
-    "fail_kind": "permission"
+    "fail_count": 0
   },
   "BV1E9y2zZEfL": {
     "bvid": "BV1E9y2zZEfL",
@@ -35,11 +33,10 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-11-26",
-    "status": "skipped",
+    "status": "queued",
     "parts": 0,
     "added_at": "2026-12-09 09:48:30",
-    "fail_count": 0,
-    "fail_kind": "permission"
+    "fail_count": 0
   },
   "BV1sMsV6rEhG": {
     "bvid": "BV1sMsV6rEhG",
@@ -47,11 +44,10 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-11-14",
-    "status": "skipped",
+    "status": "queued",
     "parts": 0,
     "added_at": "2026-12-09 09:48:30",
-    "fail_count": 0,
-    "fail_kind": "permission"
+    "fail_count": 0
   },
   "BV16mWy6HEAR": {
     "bvid": "BV16mWy6HEAR",
