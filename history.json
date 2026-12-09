@@ -227,9 +227,15 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-10-25",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 120,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[4K 超高清]_2026-10-25_今天吃玉米粑粑.xml"
+    ],
+    "backed_up_at": "2026-12-09 12:58:26",
+    "status": "ok",
     "fail_count": 0
   },
   "BV1wbnb6zEXC": {
@@ -238,9 +244,16 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-10-23",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 120,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[4K 超高清]_2026-10-23_今天去贵州玩.mp4",
+      "bilibili/猫子柒来了/[4K 超高清]_2026-10-23_今天去贵州玩.xml"
+    ],
+    "backed_up_at": "2026-12-09 12:59:18",
+    "status": "ok",
     "fail_count": 0
   },
   "BV14Bnz6GEXB": {
@@ -249,9 +262,15 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-10-21",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 112,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[1080P 高码率]_2026-10-21_今天…….xml"
+    ],
+    "backed_up_at": "2026-12-09 13:00:09",
+    "status": "ok",
     "fail_count": 0
   },
   "BV1bwnF6eEYV": {
@@ -260,9 +279,15 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-10-20",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 112,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[1080P 高码率]_2026-10-20_今天吃红糖糍粑.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:01:11",
+    "status": "ok",
     "fail_count": 0
   },
   "BV1Dong6iEQD": {
@@ -271,9 +296,15 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-10-18",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 120,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[4K 超高清]_2026-10-18_今天吃重阳糕.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:02:27",
+    "status": "ok",
     "fail_count": 0
   },
   "BV1CfJD6eE4K": {
@@ -282,9 +313,15 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-10-16",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 120,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[4K 超高清]_2026-10-16_今天做蜂蜜柚子茶.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:03:43",
+    "status": "ok",
     "fail_count": 0
   },
   "BV1ZqpX6TE6a": {
@@ -293,9 +330,15 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-10-12",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 112,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[1080P 高码率]_2026-10-12_今天喝无花果酒.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:04:45",
+    "status": "ok",
     "fail_count": 0
   },
   "BV1Wrp76mEZe": {
@@ -304,9 +347,15 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-10-11",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 120,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[4K 超高清]_2026-10-11_今天吃河蟹.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:06:01",
+    "status": "ok",
     "fail_count": 0
   },
   "BV1UNHQ6jEnY": {
@@ -315,9 +364,15 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-10-10",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 120,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[4K 超高清]_2026-10-10_今天做个屋.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:07:07",
+    "status": "ok",
     "fail_count": 0
   },
   "BV1Xops6SEme": {
@@ -326,9 +381,15 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-10-09",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 120,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[4K 超高清]_2026-10-09_今天做香水.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:08:13",
+    "status": "ok",
     "fail_count": 0
   },
   "BV1taHC6dE48": {
