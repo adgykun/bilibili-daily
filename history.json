@@ -59,9 +59,16 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-11-11",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30",
+    "qn": 112,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[1080P 高码率]_2026-11-11_今天喂猪.mp4",
+      "bilibili/猫子柒来了/[1080P 高码率]_2026-11-11_今天喂猪.xml"
+    ],
+    "backed_up_at": "2026-12-09 11:53:26",
+    "status": "ok",
     "fail_count": 0
   },
   "BV1CeWM6sEkf": {
