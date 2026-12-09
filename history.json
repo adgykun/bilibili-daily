@@ -23,10 +23,11 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-11-30",
-    "status": "queued",
+    "status": "skipped",
     "parts": 0,
     "added_at": "2026-12-09 09:48:30",
-    "fail_count": 0
+    "fail_count": 0,
+    "fail_kind": "permission"
   },
   "BV1E9y2zZEfL": {
     "bvid": "BV1E9y2zZEfL",
