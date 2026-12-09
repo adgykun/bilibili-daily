@@ -31,6 +31,8 @@ API_SPACE = "https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/space"
 API_VIEW = "https://api.bilibili.com/x/web-interface/view"
 API_PLAYURL = "https://api.bilibili.com/x/player/wbi/playurl"
 API_SPI = "https://api.bilibili.com/x/frontend/finger/spi"
+API_SEASONS = "https://api.bilibili.com/x/polymer/web-space/seasons_series_list"
+API_SEASON_ARCHIVES = "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list"
 API_COOKIE_INFO = "https://passport.bilibili.com/x/passport-login/web/cookie/info"
 API_COOKIE_REFRESH = "https://passport.bilibili.com/x/passport-login/web/cookie/refresh"
 API_COOKIE_CONFIRM = "https://passport.bilibili.com/x/passport-login/web/confirm/refresh"
@@ -328,6 +330,75 @@ class BiliClient:
             qn = int(max(aq))
             return qn, QUALITY_MAP.get(qn, str(qn))
         return 0, "未知"
+
+    # ---- 合集（seasons）----
+    def get_user_seasons(self, mid, page_size: int = 50, max_pages: int = 10) -> list[dict]:
+        """枚举某 UP 创建的所有合集，返回 [{season_id,name,total,cover,mid}]。"""
+        out: list[dict] = []
+        seen: set = set()
+        page = 1
+        while page <= max_pages:
+            params = {"mid": str(mid), "page_num": page, "page_size": page_size,
+                      "web_location": "333.999"}
+            data = self._get(API_SEASONS, params, wbi=True)
+            il = data.get("items_lists") or {}
+            seasons = il.get("seasons_list") or []
+            for s in seasons:
+                meta = s.get("meta") or {}
+                sid = meta.get("season_id")
+                if sid and sid not in seen:
+                    seen.add(sid)
+                    out.append({
+                        "season_id": sid,
+                        "name": meta.get("name", ""),
+                        "total": int(meta.get("total") or 0),
+                        "cover": _to_https(meta.get("cover", "")),
+                        "mid": meta.get("mid") or mid,
+                    })
+            pg = il.get("page") or {}
+            total = int(pg.get("total") or 0)
+            if not seasons or page * page_size >= total:
+                break
+            page += 1
+        return out
+
+    def get_season_archives(self, mid, season_id, page_size: int = 50,
+                            max_pages: int = 20) -> list[dict]:
+        """拉取某合集内视频（翻页），返回与空间动态一致的 item 结构。"""
+        out: list[dict] = []
+        seen: set = set()
+        page = 1
+        while page <= max_pages:
+            params = {"mid": str(mid), "season_id": str(season_id), "sort_reverse": "false",
+                      "page_num": page, "page_size": page_size, "web_location": "333.999"}
+            data = self._get(API_SEASON_ARCHIVES, params, wbi=True)
+            archives = data.get("archives") or []
+            meta = data.get("meta") or {}
+            pg = data.get("page") or {}
+            up_mid = meta.get("mid") or mid
+            for a in archives:
+                bvid = a.get("bvid")
+                if not bvid or bvid in seen:
+                    continue
+                seen.add(bvid)
+                out.append({
+                    "bvid": bvid,
+                    "aid": a.get("aid", ""),
+                    "title": a.get("title", ""),
+                    "cover": _to_https(a.get("pic", "")),
+                    "duration": "",
+                    "pub_ts": a.get("pubdate") or a.get("ctime") or 0,
+                    "up_name": "",
+                    "up_mid": up_mid,
+                    "up_avatar": "",
+                    "_source": "season",
+                    "_season_id": season_id,
+                })
+            total = int(pg.get("total") or meta.get("total") or 0)
+            if not archives or page * page_size >= total:
+                break
+            page += 1
+        return out
 
     # ---- Cookie 刷新原子步骤 ----
     def cookie_need_refresh(self) -> tuple[bool, int]:

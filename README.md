@@ -15,6 +15,7 @@ WebDAV / 飞书 / history / Actions 设计，**不包含**任何抖音特有逻�
 - **yutto 下载**：子进程调用 `yutto`，请求最高清晰度、跟随账号实际可访问的最高画质自动降级；
   同步下载弹幕（xml），音视频由系统 ffmpeg 合并。**绝不使用 `yutto --batch` 全量重下**。
 - **增量去重**：`history.json` 记录已备份 BV，只下载新增投稿，幂等运行不重复下载、不重复推送。
+- **合集备份**：默认自动枚举 UP 的全部合集并备份其中视频；也可在 `BILI_URL` 直接贴合集链接（`.../lists/{season_id}`）只备份指定合集。合集视频经 `history.json` 去重、按轮次逐步补齐（`FETCH_SEASONS` 可关闭）。
 - **凭据自动续期（与抖音版最大差异）**：B 站 Cookie 可通过官方 refresh 流程续期，
   `refresh_token` 每次刷新都会轮换，新值随加密状态文件持久化到 WebDAV。
 - **凭据加密存储**：凭据 JSON 用 Fernet 加密后上传 `bilibili/_state/credentials.enc`，
@@ -103,7 +104,8 @@ python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().d
 仓库 → Settings → Secrets and variables → Actions：
 - 在 **Secrets** 里依次新增：`BILI_COOKIE`、`BILI_REFRESH_TOKEN`、`CRED_KEY`、
   `WEBDAV_URL`、`WEBDAV_USER`、`WEBDAV_PASS`、`FEISHU_WEBHOOK`。
-- 切到 **Variables** 里新增：`BILI_URL`（多个 UP 用空格 / 逗号 / 换行分隔）、`MAX_PER_RUN`。
+- 切到 **Variables** 里新增：`BILI_URL`（多个 UP 用空格 / 逗号 / 换行分隔；也可填合集链接 `.../lists/{season_id}`）、`MAX_PER_RUN`。
+- 合集相关（可选）：`FETCH_SEASONS`（默认 `1`，是否自动抓该 UP 的全部合集）、`SEASON_MAX_PAGES`（默认 `20`）。在 `BILI_URL` 里贴合集链接即可只抓指定合集。
 
 ### 第四步：手动运行验证
 

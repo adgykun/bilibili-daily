@@ -56,6 +56,8 @@ jobs:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           MAX_PER_RUN: ${{ github.event.inputs.max || vars.MAX_PER_RUN || '30' }}
           MAX_BYTES_PER_RUN: ${{ vars.MAX_BYTES_PER_RUN || '2147483648' }}
+          FETCH_SEASONS: ${{ vars.FETCH_SEASONS || '1' }}
+          SEASON_MAX_PAGES: ${{ vars.SEASON_MAX_PAGES || '20' }}
         run: python main.py
       - name: 提交历史记录
         if: always()

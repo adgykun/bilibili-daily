@@ -59,6 +59,10 @@ RECENT_DAYS = int(os.environ.get("RECENT_DAYS", "30"))
 PAGE_LIMIT = int(os.environ.get("PAGE_LIMIT", "20"))
 # 失效抽查每轮抽样数量
 INVALID_SAMPLE = int(os.environ.get("INVALID_SAMPLE", "10"))
+# 是否自动枚举并备份 UP 的所有合集（1=是，0=否）
+FETCH_SEASONS = os.environ.get("FETCH_SEASONS", "1") not in ("0", "false", "False", "")
+# 单合集翻页上限
+SEASON_MAX_PAGES = int(os.environ.get("SEASON_MAX_PAGES", "20"))
 DRY_RUN = os.environ.get("DRY_RUN", "") in ("1", "true", "True")
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -107,6 +111,42 @@ def parse_up_mids(raw: str) -> list[str]:
             if tok.isdigit() and tok not in mids:
                 mids.append(tok)
     return mids
+
+
+def parse_up_targets(raw: str) -> dict:
+    """解析 BILI_URL，返回 {"mids": [...], "seasons": [(mid, season_id), ...]}。
+
+    兼容：UP 空间主页链接、合集链接（/lists/{sid}、/channel/collectiondetail?sid=）、纯数字 mid。
+    """
+    mids: list[str] = []
+    seasons: list[tuple] = []
+    if not raw:
+        return {"mids": mids, "seasons": seasons}
+    found = re.findall(r'https?://[^\s,\n\r，;；"\'<>（）()【】《》「」『』“”‘’。！？：、]+', raw)
+    for u in found:
+        m = re.search(r"space\.bilibili\.com/(\d+)(/[^\s]*)?", u)
+        if not m:
+            continue
+        mid = m.group(1)
+        rest = m.group(2) or ""
+        sid = None
+        ms = re.search(r"/(?:lists|list)/(\d+)", rest)
+        if ms:
+            sid = ms.group(1)
+        if sid is None:
+            ms = re.search(r"[?&]sid=(\d+)", u)
+            if ms:
+                sid = ms.group(1)
+        if sid:
+            if (mid, sid) not in seasons:
+                seasons.append((mid, sid))
+        elif mid not in mids:
+            mids.append(mid)
+    if not found:
+        for tok in re.split(r"[\s,，;；]+", raw):
+            if tok.isdigit() and tok not in mids:
+                mids.append(tok)
+    return {"mids": mids, "seasons": seasons}
 
 
 def classify_videos(vids: list[dict], backed_set: set) -> tuple[list[dict], list[dict]]:
@@ -323,6 +363,7 @@ def main() -> int:
     history = load_history()
     history.setdefault("_meta", {"version": 1})
     avatars = history.setdefault("_avatars", {})
+    hist_seasons = history.setdefault("_seasons", {})
 
     wd = WebDAV(WD_URL, WD_USER, WD_PASS)
     feishu = Feishu(FEISHU_WEBHOOK)
@@ -433,12 +474,87 @@ def main() -> int:
         print(f"[info] Run summary: Success 0, Skipped {sum(s['skip'] for s in stats.values())}, Failed 0")
         return 0
 
+    # 5.5 合集：枚举 UP 全部合集 + 指定合集链接，拉取后与 history 去重
+    targets = parse_up_targets(URL_RAW)
+    mid_name = {}
+    for _up_name, _s in stats.items():
+        if _s.get("mid") is not None:
+            mid_name[str(_s.get("mid"))] = _up_name
+    season_jobs: list[tuple] = []  # (mid, sid, meta)
+    if FETCH_SEASONS:
+        for _up_name, _s in list(stats.items()):
+            _mid = _s.get("mid")
+            if not _mid:
+                continue
+            try:
+                _ses = client.get_user_seasons(_mid)
+            except RiskControlError as e:
+                save_history(history)
+                return report_and_exit(feishu, "枚举合集触发风控", f"mid={_mid}：{e}", "SEASON_RISK", 0)
+            except Exception as e:
+                fails.append(f"UP {_mid} 合集枚举失败：{e}")
+                continue
+            for _se in _ses:
+                season_jobs.append((str(_mid), str(_se["season_id"]), _se))
+    for (_mid, _sid) in targets["seasons"]:
+        season_jobs.append((str(_mid), str(_sid), {"season_id": _sid, "name": "", "total": 0}))
+
+    _seen_season = set()
+    for (_mid, _sid, _se) in season_jobs:
+        if (_mid, _sid) in _seen_season:
+            continue
+        _seen_season.add((_mid, _sid))
+        _prev = hist_seasons.get(_sid)
+        _cur_total = int(_se.get("total") or 0)
+        try:
+            if _prev is None or _cur_total > int((_prev or {}).get("total") or 0):
+                _items = client.get_season_archives(_mid, _sid, max_pages=SEASON_MAX_PAGES)
+            else:
+                _items = client.get_season_archives(_mid, _sid, max_pages=1)
+        except RiskControlError as e:
+            save_history(history)
+            return report_and_exit(feishu, "拉取合集触发风控", f"season={_sid}：{e}", "SEASON_RISK", 0)
+        except Exception as e:
+            fails.append(f"合集 {_sid} 拉取失败：{e}")
+            continue
+        _up = safe_name(mid_name.get(_mid, "")) or f"UP_{_mid}"
+        _added = 0
+        for _it in _items:
+            _bv = _it["bvid"]
+            if _bv in backed_bvids:
+                continue
+            if not isinstance(history.get(_bv), dict):
+                history[_bv] = {"bvid": _bv, "title": _it.get("title", ""), "up": _up,
+                                "mid": _it.get("up_mid") or _mid, "pub_date": fmt_date(_it.get("pub_ts")),
+                                "status": "queued", "season_id": _sid, "cover": _it.get("cover", ""),
+                                "added_at": datetime.now(BJ).strftime("%Y-%m-%d %H:%M:%S")}
+                _added += 1
+            backed_bvids.add(_bv)
+        _pulled_all = (not _cur_total) or (len(_items) >= _cur_total)
+        _rec = hist_seasons.get(_sid) or {}
+        _rec.update({"mid": _mid, "name": _se.get("name", ""),
+                     "synced_at": datetime.now(BJ).strftime("%Y-%m-%d %H:%M:%S")})
+        if _pulled_all:
+            _rec["total"] = _cur_total or len(_items)
+        hist_seasons[_sid] = _rec
+        if _added:
+            print(f"[season] {_sid}（{_se.get('name', '')}）新增待备份 {_added} 个")
+
     # 6. 构建任务：新投稿 + 近 30 天回扫（网络失败重试 / 分P增量）
     tasks: list[dict] = []
     seen_task: set[str] = set()
     for it in new_items:
         tasks.append({"it": it, "only_pages": None, "reason": "new"})
         seen_task.add(it["bvid"])
+    # 合集发现后写入 queued 的待下载条目（不受近 30 天限制）
+    for bvid, rec in list(history.items()):
+        if not bvid.startswith("BV") or not isinstance(rec, dict) or bvid in seen_task:
+            continue
+        if rec.get("status") == "queued":
+            tasks.append({"it": {"bvid": bvid, "title": rec.get("title", ""), "up_name": rec.get("up", ""),
+                                 "up_mid": rec.get("mid"), "pub_ts": 0, "cover": rec.get("cover", ""),
+                                 "up_avatar": ""}, "only_pages": None, "reason": "season"})
+            seen_task.add(bvid)
     for bvid, rec in list(history.items()):
         if not bvid.startswith("BV") or not isinstance(rec, dict) or bvid in seen_task:
             continue
