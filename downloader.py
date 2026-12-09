@@ -128,7 +128,7 @@ class Downloader:
         """调用 yutto 下载单个分P，并归一化文件名、探测分辨率、分类失败。"""
         url = f"https://www.bilibili.com/video/{bvid}"
         cmd = [
-            sys.executable, "-m", "yutto", url,
+            sys.executable, "-m", "yutto", "download", url,
             "--auth-file", str(auth_path),
             "--auth-profile", "default",
             "-q", str(self.quality),
