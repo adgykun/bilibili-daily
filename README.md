@@ -12,8 +12,7 @@ WebDAV / 飞书 / history / Actions 设计，**不包含**任何抖音特有逻�
 
 - **空间动态接口拉取投稿**：用 `x/polymer/web-dynamic/v1/feed/space`（含 WBI 签名），
   比空间投稿接口风控更宽松。
-- **yutto 下载**：子进程调用 `yutto`，请求最高清晰度、跟随账号实际可访问的最高画质自动降级；
-  同步下载弹幕（xml），音视频由系统 ffmpeg 合并。**绝不使用 `yutto --batch` 全量重下**。
+- **yt-dlp 下载**：子进程调用 `yt-dlp`（锁定版本），`bestvideo+bestaudio/best` 合并为 mp4，跟随账号实际可访问画质；运行时生成 Netscape cookies（含 buvid3/buvid4，权限 0600，用完即删）；弹幕单独抓 `comment.bilibili.com/{cid}.xml`。**遇提取失败 / 412 风控，第一步先升级 yt-dlp**。
 - **增量去重**：`history.json` 记录已备份 BV，只下载新增投稿，幂等运行不重复下载、不重复推送。
 - **合集备份**：默认自动枚举 UP 的全部合集并备份其中视频；也可在 `BILI_URL` 直接贴合集链接（`.../lists/{season_id}`）只备份指定合集。合集视频经 `history.json` 去重、按轮次逐步补齐（`FETCH_SEASONS` 可关闭）。
 - **凭据自动续期（与抖音版最大差异）**：B 站 Cookie 可通过官方 refresh 流程续期，

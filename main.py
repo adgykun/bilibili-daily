@@ -676,6 +676,7 @@ def main() -> int:
             budget_left -= bv_bytes
 
             if uploaded and ok_parts > 0:
+                actual_label = next((r.get("quality_label") for r in results if r.get("quality_label")), label)
                 prev_files = rec.get("files", []) if isinstance(rec, dict) else []
                 total_parts = max(existing_parts, max(only_pages) if only_pages else len(pages))
                 history[bvid] = {
@@ -685,7 +686,7 @@ def main() -> int:
                     "mid": it.get("up_mid") or (rec.get("mid") if isinstance(rec, dict) else None),
                     "pub_date": pub_date,
                     "qn": qn,
-                    "quality": label,
+                    "quality": actual_label,
                     "resolution": resolutions[0] if resolutions else "",
                     "parts": total_parts,
                     "files": prev_files + uploaded,
@@ -695,7 +696,7 @@ def main() -> int:
                 }
                 success += 1
                 st["new"] += 1
-                print(f"[ok] {bvid} 已备份（画质 {label}，本次 {ok_parts} P）")
+                print(f"[ok] {bvid} 已备份（画质 {actual_label}，本次 {ok_parts} P）")
 
             # 封面 / 头像（仅新视频）
             if task["reason"] == "new" and uploaded:
