@@ -303,6 +303,10 @@ def record_fail(history: dict, bvid: str, it: dict, up_name: str, kind: str,
         rec["abandon_notified"] = True
         fails.append(f"{bvid} 连续网络失败达上限，已标记 abandoned：{rec.get('title', '')}")
     history[bvid] = rec
+    try:
+        save_history(history)
+    except Exception:
+        pass
     st["fail"] += 1
 
 
@@ -605,6 +609,7 @@ def main() -> int:
                 rec.update({"bvid": bvid, "title": it.get("title", ""), "up": up_name,
                             "status": "unavailable", "note": "稿件已删除/失效"})
                 history[bvid] = rec
+                save_history(history)
                 print(f"[skip] {bvid} 稿件已删除/失效，标记 unavailable")
                 continue
             if status in ("auditing", "hidden", "unknown"):
@@ -696,6 +701,7 @@ def main() -> int:
                 }
                 success += 1
                 st["new"] += 1
+                save_history(history)
                 print(f"[ok] {bvid} 已备份（画质 {actual_label}，本次 {ok_parts} P）")
 
             # 封面 / 头像（仅新视频）
