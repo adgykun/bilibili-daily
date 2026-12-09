@@ -1242,5 +1242,22 @@
     "status": "queued",
     "parts": 0,
     "added_at": "2026-12-09 09:48:30"
+  },
+  "BV1piCezZEa1": {
+    "bvid": "BV1piCezZEa1",
+    "title": "今天去重庆",
+    "up": "猫子柒来了",
+    "mid": 313310554,
+    "pub_date": "2026-12-09",
+    "qn": 112,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[1080P 高码率]_2026-12-09_今天去重庆.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:58:52",
+    "status": "ok",
+    "fail_count": 0
   }
 }
