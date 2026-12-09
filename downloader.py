@@ -146,6 +146,7 @@ class Downloader:
             "--write-info-json",
             "--no-progress", "--newline",
             "--retries", "3", "--fragment-retries", "3",
+            "--http-chunk-size", "10M",
         ]
         if multi:
             cmd += ["--playlist-items", str(page_no)]
