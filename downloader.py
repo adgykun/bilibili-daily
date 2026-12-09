@@ -155,7 +155,9 @@ class Downloader:
 
         out = (proc.stdout or "") + "\n" + (proc.stderr or "")
         if proc.returncode != 0:
-            return self._fail(page_no, _tail(out) or f"yt-dlp 退出码 {proc.returncode}", classify_error(out))
+            kind = classify_error(out)
+            print(f"[yt-dlp-fail] rc={proc.returncode} kind={kind} :: {_tail(out, 900)}", flush=True)
+            return self._fail(page_no, _tail(out) or f"yt-dlp 退出码 {proc.returncode}", kind)
 
         # 1) 从 info json 取实际分辨率/画质
         resolution = None
