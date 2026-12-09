@@ -13,6 +13,7 @@ WebDAV / 飞书 / history / Actions 设计，**不包含**任何抖音特有逻�
 - **空间动态接口拉取投稿**：用 `x/polymer/web-dynamic/v1/feed/space`（含 WBI 签名），
   比空间投稿接口风控更宽松。
 - **yt-dlp 下载**：子进程调用 `yt-dlp`（锁定版本），`bestvideo+bestaudio/best` 合并为 mp4，跟随账号实际可访问画质；运行时生成 Netscape cookies（含 buvid3/buvid4，权限 0600，用完即删）；弹幕单独抓 `comment.bilibili.com/{cid}.xml`。**遇 `403/567` 首选加 `--http-chunk-size 10M`（B 站视频 CDN 要求分块 Range 请求，不加会被 403）；仍失败再升级 yt-dlp**。
+- **画质标注**：文件名/战报里的 `[画质]` 前缀取**实际下载分辨率**（按短边判定：竖屏 `1080×1920` 记为 `1080P`），**不使用 playurl 的“期望最高档”**，避免把仅会员可用的 4K/高码率误标成已下载。
 - **增量去重**：`history.json` 记录已备份 BV，只下载新增投稿，幂等运行不重复下载、不重复推送。
 - **合集备份**：默认自动枚举 UP 的全部合集并备份其中视频；也可在 `BILI_URL` 直接贴合集链接（`.../lists/{season_id}`）只备份指定合集。合集视频经 `history.json` 去重、按轮次逐步补齐（`FETCH_SEASONS` 可关闭）。
 - **凭据自动续期（与抖音版最大差异）**：B 站 Cookie 可通过官方 refresh 流程续期，
