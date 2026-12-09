@@ -869,9 +869,16 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-07-22",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30"
+    "qn": 112,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[1080P 高码率]_2026-07-22_今天吃鸡蛋面#大橘为重 #猫咪的迷惑行为 #猫咪 #猫子柒.xml"
+    ],
+    "backed_up_at": "2026-12-09 15:03:21",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1xwKt6TEvw": {
     "bvid": "BV1xwKt6TEvw",
