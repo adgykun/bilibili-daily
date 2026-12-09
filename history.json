@@ -568,9 +568,16 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-09-22",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30"
+    "qn": 120,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[4K 超高清]_2026-09-22_今天做一个超级无敌大猫砂盆.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:23:27",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1bThe6sEJn": {
     "bvid": "BV1bThe6sEJn",
@@ -578,9 +585,16 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-09-21",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30"
+    "qn": 120,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[4K 超高清]_2026-09-21_今天做抹茶.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:24:36",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1CzeM67EMs": {
     "bvid": "BV1CzeM67EMs",
@@ -658,9 +672,16 @@
     "up": "猫子柒来了",
     "mid": 313310554,
     "pub_date": "2026-09-04",
-    "status": "queued",
-    "parts": 0,
-    "added_at": "2026-12-09 09:48:30"
+    "qn": 120,
+    "quality": "2K",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/猫子柒来了/[4K 超高清]_2026-09-04_今天跳个舞吧.xml"
+    ],
+    "backed_up_at": "2026-12-09 13:38:10",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1D5t966E7M": {
     "bvid": "BV1D5t966E7M",
