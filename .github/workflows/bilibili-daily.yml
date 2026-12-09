@@ -56,7 +56,7 @@ jobs:
           WEBDAV_USER: ${{ secrets.WEBDAV_USER }}
           WEBDAV_PASS: ${{ secrets.WEBDAV_PASS }}
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
-          MAX_PER_RUN: ${{ vars.MAX_PER_RUN || github.event.inputs.max || '30' }}
+          MAX_PER_RUN: ${{ github.event.inputs.max || vars.MAX_PER_RUN || '30' }}
           MAX_BYTES_PER_RUN: ${{ vars.MAX_BYTES_PER_RUN || '2147483648' }}
           FETCH_SEASONS: ${{ vars.FETCH_SEASONS || '1' }}
           SEASON_MAX_PAGES: ${{ vars.SEASON_MAX_PAGES || '20' }}
@@ -72,4 +72,5 @@ jobs:
           git config user.email "bot@noreply.github.com"
           git add history.json
           git diff --cached --quiet || git commit -m "chore: 更新备份历史记录"
-          git push || true
+          git pull --no-rebase --no-edit -X ours origin main || true
+          git push origin HEAD:main || true
