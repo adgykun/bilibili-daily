@@ -5,7 +5,14 @@ import stat
 import tempfile
 from pathlib import Path
 
-from downloader import classify_error, _height_label, Downloader
+from downloader import classify_error, _height_label, _dims_label, Downloader
+
+
+def test_dims_label_portrait():
+    # 竖屏 1080x1920 应按短边判为 1080P（旧逻辑按高 1920 误判 2K）
+    assert _dims_label(1080, 1920) == "1080P"
+    assert _dims_label(3840, 2160) == "4K"
+    assert _dims_label(None, 1080) == "1080P"
 
 
 def test_classify_error():

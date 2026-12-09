@@ -57,6 +57,12 @@ def _parse_cookie(cookie: str) -> dict:
     return d
 
 
+def _dims_label(w, h):
+    """按“短边”min(宽,高)判定清晰度；竖屏 1080x1920 不会被 1920 高误判成 2K。"""
+    vals = [int(x) for x in (w, h) if x]
+    return _height_label(min(vals)) if vals else None
+
+
 def _height_label(h: int) -> str:
     """按高度给画质标签（用于 history / 文件名 / 战报）。"""
     if h >= 2160:
@@ -179,7 +185,7 @@ class Downloader:
                             break
                 if h:
                     resolution = f"{w}x{h}" if w else f"{h}P"
-                    quality_label = _height_label(int(h))
+                    quality_label = _dims_label(w, h)
             except Exception:
                 pass
 

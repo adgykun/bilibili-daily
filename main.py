@@ -633,10 +633,10 @@ def main() -> int:
             pub_date = fmt_date(it.get("pub_ts")) if it.get("pub_ts") else (rec.get("pub_date") if isinstance(rec, dict) else DATE)
             title = safe_name(it.get("title") or (rec.get("title") if isinstance(rec, dict) else ""))
 
-            def name_builder(pg, _t=title, _d=pub_date, _m=len(pages) > 1, _q=label):
+            def name_builder(pg, _t=title, _d=pub_date, _m=len(pages) > 1):
                 if _m:
-                    return f"[{_q}]_{_d}_{_t}_p{int(pg.get('page') or 1)}"
-                return f"[{_q}]_{_d}_{_t}"
+                    return f"{_d}_{_t}_p{int(pg.get('page') or 1)}"
+                return f"{_d}_{_t}"
 
             try:
                 results = downloader.download_bv(bvid, pages, name_builder, only_pages=only_pages)
@@ -668,8 +668,9 @@ def main() -> int:
                 bv_bytes += size
                 if r.get("resolution"):
                     resolutions.append(r["resolution"])
+                _qlab = r.get("quality_label") or label or "未知"
                 for local in r["files"]:
-                    remote = f"bilibili/{up_name}/{Path(local).name}"
+                    remote = f"bilibili/{up_name}/[{_qlab}]_{Path(local).name}"
                     if wd.put_file(remote, local):
                         uploaded.append(remote)
                         try:
