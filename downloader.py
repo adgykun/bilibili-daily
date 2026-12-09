@@ -135,7 +135,11 @@ class Downloader:
         cmd = [
             sys.executable, "-m", "yt_dlp", url,
             "--cookies", str(ck),
-            "-f", "bestvideo+bestaudio/best",
+            "-f", "bv*[vcodec^=avc1]+ba/bv*+ba/b",
+            "--impersonate", "chrome",
+            "--add-header", "Referer:https://www.bilibili.com/",
+            "--add-header", "Origin:https://www.bilibili.com",
+            "--user-agent", UA,
             "--merge-output-format", "mp4",
             "--ffmpeg-location", self.ffmpeg,
             "-o", str(part_dir / "%(title)s.%(ext)s"),
