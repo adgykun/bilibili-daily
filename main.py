@@ -765,6 +765,10 @@ def main() -> int:
     tot_skip = sum(s["skip"] for s in stats.values())
     tot_fail = sum(s["fail"] for s in stats.values())
     print(f"[info] Run summary: Success {tot_new}, Skipped {tot_skip}, Failed {tot_fail}")
+    if fails:
+        print(f"[diag] fails({len(fails)}): " + " | ".join(str(x) for x in fails[:8]))
+    if invalid_now:
+        print(f"[diag] invalid_now({len(invalid_now)}): " + " | ".join(str(x) for x in invalid_now[:8]))
 
     if risk_abort:
         feishu.p0("下载触发风控，本轮中止",
