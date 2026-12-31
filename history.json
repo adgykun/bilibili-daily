@@ -10,19 +10,19 @@
     "4663971": {
       "mid": "435236216",
       "name": "合集·欧太日常集锦",
-      "synced_at": "2027-01-01 02:03:50",
+      "synced_at": "2027-01-01 06:20:14",
       "total": 78
     },
     "4663923": {
       "mid": "435236216",
       "name": "合集·欧太模特剪辑",
-      "synced_at": "2027-01-01 02:03:51",
+      "synced_at": "2027-01-01 06:20:15",
       "total": 4
     },
     "9896728": {
       "mid": "3747566655113843",
       "name": "合集·01",
-      "synced_at": "2027-01-01 02:03:51",
+      "synced_at": "2027-01-01 06:20:15",
       "total": 22
     }
   },
@@ -2042,10 +2042,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-02-16",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/0bef8a4dd0042e33315d92959fb47938afc0ba07.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 64,
+    "quality": "720P",
+    "resolution": "720x720",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[720P]_2025-02-16_Christ.mp4",
+      "bilibili/UP_435236216/[720P]_2025-02-16_Christ.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:20:27",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV15nPTe7Ekm": {
     "bvid": "BV15nPTe7Ekm",
@@ -2053,10 +2060,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-02-22",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/887712d335f17b37110213f6fd85c6a2989113eb.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 64,
+    "quality": "720P",
+    "resolution": "720x1280",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[720P]_2025-02-22_经济危机下欧太和妹妹画饼充饥(.mp4",
+      "bilibili/UP_435236216/[720P]_2025-02-22_经济危机下欧太和妹妹画饼充饥(.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:20:52",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1S2QUY4ERz": {
     "bvid": "BV1S2QUY4ERz",
@@ -2064,10 +2078,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-03-15",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/6ec216af2357c5771ccc7569fb491b04a19daaf8.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 64,
+    "quality": "720P",
+    "resolution": "720x1280",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[720P]_2025-03-15_欧太犟如牛犊🐮 气笑老窦.mp4",
+      "bilibili/UP_435236216/[720P]_2025-03-15_欧太犟如牛犊🐮 气笑老窦.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:21:06",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1e6JwzaEoM": {
     "bvid": "BV1e6JwzaEoM",
@@ -2075,10 +2096,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-05-17",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/480a09830bad9ff3545c70e82a8dad3fed4cc703.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 64,
+    "quality": "720P",
+    "resolution": "720x1280",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[720P]_2025-05-17_美国可爱欧太的经典风采💕.mp4",
+      "bilibili/UP_435236216/[720P]_2025-05-17_美国可爱欧太的经典风采💕.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:21:17",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1XG7NzhEwo": {
     "bvid": "BV1XG7NzhEwo",
@@ -2086,10 +2114,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-05-31",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i1.hdslb.com/bfs/archive/743b1342670b1c71e2568f46b9f8a56a9a331878.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 64,
+    "quality": "720P",
+    "resolution": "720x1280",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[720P]_2025-05-31_两小儿对小学数学的高谈阔论.mp4",
+      "bilibili/UP_435236216/[720P]_2025-05-31_两小儿对小学数学的高谈阔论.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:21:40",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1SnxszKEiV": {
     "bvid": "BV1SnxszKEiV",
@@ -2097,10 +2132,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-10-04",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/ccc8b1d07a3e536530979495939c75a9bff13004.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 64,
+    "quality": "720P",
+    "resolution": "720x1280",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[720P]_2025-10-04_🎂.mp4",
+      "bilibili/UP_435236216/[720P]_2025-10-04_🎂.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:21:59",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1911GBuE4n": {
     "bvid": "BV1911GBuE4n",
@@ -2108,10 +2150,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-11-01",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/3340a9e94adb314fab38571fb22bd756b813ece1.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2025-11-01_在万圣节提到这个男人👻夜里小儿都不敢啼哭…….mp4",
+      "bilibili/UP_435236216/[1080P]_2025-11-01_在万圣节提到这个男人👻夜里小儿都不敢啼哭…….xml"
+    ],
+    "backed_up_at": "2027-01-01 06:22:10",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1iJ11BKECm": {
     "bvid": "BV1iJ11BKECm",
@@ -2119,10 +2168,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-11-07",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i1.hdslb.com/bfs/archive/3fd3334a5e4e0ba76190579d1e5b276d80e2e4e7.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2025-11-07_🎂Desmond🎂.mp4",
+      "bilibili/UP_435236216/[1080P]_2025-11-07_🎂Desmond🎂.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:22:26",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1RjCQByE1W": {
     "bvid": "BV1RjCQByE1W",
@@ -2130,10 +2186,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-11-16",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/278758a91ab09b15ed8ab1bac2f25d7cd56c37e6.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2025-11-16_Eugenio.mp4",
+      "bilibili/UP_435236216/[1080P]_2025-11-16_Eugenio.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:23:13",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1FnUsBoEH8": {
     "bvid": "BV1FnUsBoEH8",
@@ -2141,10 +2204,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-11-22",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/89ec9c7ad9d9c4ab1c8f55aa1560382d3c87a486.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2025-11-22_😈腹黑欧太欲擒故纵😈.mp4",
+      "bilibili/UP_435236216/[1080P]_2025-11-22_😈腹黑欧太欲擒故纵😈.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:24:00",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV15KSTBKEyf": {
     "bvid": "BV15KSTBKEyf",
@@ -2152,10 +2222,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-11-30",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/1018a80d6d46c9b8f4e97403a9414c74d8d5809b.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2025-11-30_你正在抱怨的环境，也许是别人想要的😂….mp4",
+      "bilibili/UP_435236216/[1080P]_2025-11-30_你正在抱怨的环境，也许是别人想要的😂….xml"
+    ],
+    "backed_up_at": "2027-01-01 06:24:15",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV13bqUBEEWA": {
     "bvid": "BV13bqUBEEWA",
@@ -2163,10 +2240,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-12-21",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/b120561bd46e706d41325e1f0b0c558d9675ffbf.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2025-12-21_世界上不存在绝对直线运动，除了欧太踢的直球⚽️.mp4",
+      "bilibili/UP_435236216/[1080P]_2025-12-21_世界上不存在绝对直线运动，除了欧太踢的直球⚽️.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:24:30",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1gSB9BAEbn": {
     "bvid": "BV1gSB9BAEbn",
@@ -2174,10 +2258,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-12-25",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/b4f4927dba47dcb1acce06202a72e866faf72b2f.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2025-12-25_🎄欧太圣诞夜开腔伤人🎄.mp4",
+      "bilibili/UP_435236216/[1080P]_2025-12-25_🎄欧太圣诞夜开腔伤人🎄.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:24:44",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1utBrBfEcL": {
     "bvid": "BV1utBrBfEcL",
@@ -2185,10 +2276,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-12-27",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/f45e62f4f79d3ab9d7defea0c17da3bd54f0e2f2.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2025-12-27_🎄Gabriel🎄.mp4",
+      "bilibili/UP_435236216/[1080P]_2025-12-27_🎄Gabriel🎄.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:25:00",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1k4iuBpEMk": {
     "bvid": "BV1k4iuBpEMk",
@@ -2196,10 +2294,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-12-31",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/7cc956a84cd4d35395ef30d70018ead0f283f907.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2025-12-31_老妪强迫欧太熬夜跨年.mp4",
+      "bilibili/UP_435236216/[1080P]_2025-12-31_老妪强迫欧太熬夜跨年.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:25:13",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1oCvDBZEn5": {
     "bvid": "BV1oCvDBZEn5",
@@ -2207,10 +2312,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-01-01",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/4d83a4705eb14fb3563142dd0fad53b6207558e5.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1916",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-01-01_采访到一半急性多动症发作的迈克尔医生(.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-01-01_采访到一半急性多动症发作的迈克尔医生(.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:25:42",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1466ZBkEx2": {
     "bvid": "BV1466ZBkEx2",
@@ -2218,10 +2330,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-01-11",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/1c4ee13fc7ceef6fea8a415decd419b92ee95ee3.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-01-11_Lennon🎂.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-01-11_Lennon🎂.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:26:23",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1bMrSBxEYF": {
     "bvid": "BV1bMrSBxEYF",
@@ -2229,10 +2348,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-01-17",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/f43889fb053c880ee85e861f31c729cdd9bd7e4e.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-01-17_不知道垂涎什么的饿狼😈.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-01-17_不知道垂涎什么的饿狼😈.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:26:38",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1fEzkBmEgg": {
     "bvid": "BV1fEzkBmEgg",
@@ -2240,10 +2366,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-01-24",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/72c7f2c704a38049440cd79fd54a410c80486bb4.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1918",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-01-24_疯狂小八.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-01-24_疯狂小八.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:28:01",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1CU6qB1EiN": {
     "bvid": "BV1CU6qB1EiN",
@@ -2251,10 +2384,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-01-30",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/41c900d17dc4db6b623cb0d5624c38412719e34d.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-01-30_欧太特有的穿衣技巧(.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-01-30_欧太特有的穿衣技巧(.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:28:57",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV15c61BDE56": {
     "bvid": "BV15c61BDE56",
@@ -2262,10 +2402,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-01-31",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i1.hdslb.com/bfs/archive/78c33a293516ae496375200088ea8874403a37ad.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-01-31_欧太好眉好貌生沙蚤(.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-01-31_欧太好眉好貌生沙蚤(.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:29:33",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1QGZLBkEkg": {
     "bvid": "BV1QGZLBkEkg",
@@ -2273,10 +2420,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-02-14",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/bc346a210c5292dd65f89f69d4d0c095b4021f57.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "720P",
+    "resolution": "1078x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[720P]_2026-02-14_Edgar.mp4",
+      "bilibili/UP_435236216/[720P]_2026-02-14_Edgar.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:30:25",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1RXZKBWE1X": {
     "bvid": "BV1RXZKBWE1X",
@@ -2284,10 +2438,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-02-16",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/14dc7734db75308665067d2e4267c6827c831bfa.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-02-16_Dempsey❤️.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-02-16_Dempsey❤️.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:30:45",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1jaZXBsEpe": {
     "bvid": "BV1jaZXBsEpe",
@@ -2295,10 +2456,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-02-18",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/af1a530ce5d0f1ff57fc632a0b843871027067a8.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-02-18_像是看到什么奇怪食物而面露难色的欧太(.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-02-18_像是看到什么奇怪食物而面露难色的欧太(.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:30:58",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1rafJBuEyH": {
     "bvid": "BV1rafJBuEyH",
@@ -2306,10 +2474,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-02-21",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i1.hdslb.com/bfs/archive/018b50bf05736c46892aee1e9d993f0c429b6edd.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-02-21_欧太十月芥菜起心(.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-02-21_欧太十月芥菜起心(.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:31:36",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1B4fiB2EPx": {
     "bvid": "BV1B4fiB2EPx",
@@ -2317,10 +2492,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-02-23",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/89248d856be076a3111017e4efa720c11411bd76.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-02-23_像是在与欧太一起玩什么而兴奋到有些失态的神秘人.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-02-23_像是在与欧太一起玩什么而兴奋到有些失态的神秘人.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:32:03",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1qTwgzLEpA": {
     "bvid": "BV1qTwgzLEpA",
@@ -2328,10 +2510,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-03-15",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/8d3278791d8b8435a143130d7202df87a30564c7.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1904",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-03-15_被古道热肠的神秘人把照片印上包装的两名欧太.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-03-15_被古道热肠的神秘人把照片印上包装的两名欧太.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:32:24",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1quRgBbEbF": {
     "bvid": "BV1quRgBbEbF",
@@ -2339,10 +2528,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-05-01",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/47c5abc51aaa46c2df54dea5ae48d485a0db51cc.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-05-01_不知道在暗示给他买什么而有些谄媚的欧太(.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-05-01_不知道在暗示给他买什么而有些谄媚的欧太(.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:33:23",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1VY576yELy": {
     "bvid": "BV1VY576yELy",
@@ -2350,10 +2546,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-05-10",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i1.hdslb.com/bfs/archive/b1f42c27603e11becafcad214bae1321eb82acfa.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-05-10_似乎因陶醉于音乐而露出池沼表情的欧太(.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-05-10_似乎因陶醉于音乐而露出池沼表情的欧太(.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:33:58",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1ewVS6wE52": {
     "bvid": "BV1ewVS6wE52",
@@ -2361,10 +2564,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2026-05-31",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/432467a1b3dc58ac8f20740689e3da83b03121cd.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 120,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2026-05-31_Henry❤️.mp4",
+      "bilibili/UP_435236216/[1080P]_2026-05-31_Henry❤️.xml"
+    ],
+    "backed_up_at": "2027-01-01 06:34:10",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1d9jH6YEx4": {
     "bvid": "BV1d9jH6YEx4",
