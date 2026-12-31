@@ -332,8 +332,9 @@ class BiliClient:
         return 0, "未知"
 
     # ---- 合集（seasons）----
-    def get_user_seasons(self, mid, page_size: int = 50, max_pages: int = 10) -> list[dict]:
+    def get_user_seasons(self, mid, page_size: int = 20, max_pages: int = 10) -> list[dict]:
         """枚举某 UP 创建的所有合集，返回 [{season_id,name,total,cover,mid}]。"""
+        page_size = min(int(page_size), 20)  # B 站该接口 page_size > 20 会返回 -400
         out: list[dict] = []
         seen: set = set()
         page = 1
