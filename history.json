@@ -3,7 +3,9 @@
     "version": 1
   },
   "_notify": {},
-  "_avatars": {},
+  "_avatars": {
+    "我喜欢眼镜小的": "https://i2.hdslb.com/bfs/face/bf12cf8e04684018d7585c444d94efd57846aab7.jpg"
+  },
   "_seasons": {},
   "BV1PUkmzPEdJ": {
     "bvid": "BV1PUkmzPEdJ",
@@ -1276,5 +1278,23 @@
     "status": "failed",
     "fail_kind": "other",
     "fail_count": 1
+  },
+  "BV1Ji2DzCEgU": {
+    "bvid": "BV1Ji2DzCEgU",
+    "title": "小合集",
+    "up": "我喜欢眼镜小的",
+    "mid": 3747566655113843,
+    "pub_date": "2026-12-31",
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/我喜欢眼镜小的/[1080P]_2026-12-31_小合集.mp4",
+      "bilibili/我喜欢眼镜小的/[1080P]_2026-12-31_小合集.xml"
+    ],
+    "backed_up_at": "2026-12-31 18:57:30",
+    "status": "ok",
+    "fail_count": 0
   }
 }
