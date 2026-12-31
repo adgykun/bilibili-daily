@@ -86,15 +86,24 @@ class CredStore:
 
         # 1. 写临时文件
         if not self.webdav.put(self.tmp_path, data):
+            print("[cred] 写入临时文件失败：" + (self.webdav.last_error or "未知原因"), flush=True)
             return False
         # 2. 若已存在正式文件，先备份为 .bak（COPY 失败则 GET+PUT 兜底）
         if self.webdav.exists(self.state_path):
             if not self.webdav.copy(self.state_path, self.bak_path):
+                print("[cred] 复制旧凭据为 .bak 失败（" + (self.webdav.last_error or "未知原因") + "），改用下载后重传", flush=True)
                 old = self.webdav.get(self.state_path)
-                if old is not None and not self.webdav.put(self.bak_path, old):
+                if old is None:
+                    print("[cred] 下载旧凭据失败：" + (self.webdav.last_error or "未知原因"), flush=True)
+                    return False
+                if not self.webdav.put(self.bak_path, old):
+                    print("[cred] 重传旧凭据为 .bak 失败：" + (self.webdav.last_error or "未知原因"), flush=True)
                     return False
         # 3. MOVE 原子替换正式文件
-        return self.webdav.move(self.tmp_path, self.state_path, overwrite=True)
+        if not self.webdav.move(self.tmp_path, self.state_path, overwrite=True):
+            print("[cred] MOVE 替换正式文件失败：" + (self.webdav.last_error or "未知原因"), flush=True)
+            return False
+        return True
 
     def bootstrap(self, cookie: str, refresh_token: str) -> dict:
         """首次引导：用 Secrets 提供的内容初始化并回写。"""
