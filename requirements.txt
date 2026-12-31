@@ -1,4 +1,4 @@
 requests>=2.31,<3
 yt-dlp==2026.12.06
-curl-cffi
+curl-cffi>=0.10,<0.18
 cryptography>=42,<46
