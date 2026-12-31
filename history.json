@@ -1266,5 +1266,15 @@
     "backed_up_at": "2026-12-09 13:58:52",
     "status": "ok",
     "fail_count": 0
+  },
+  "BV15trWYTEWM": {
+    "bvid": "BV15trWYTEWM",
+    "title": "欧太:问一个你们知道但是无法回答的问题…",
+    "up": "魄罗美味佳肴",
+    "mid": 435236216,
+    "pub_date": "2025-01-04",
+    "status": "failed",
+    "fail_kind": "other",
+    "fail_count": 1
   }
 }
