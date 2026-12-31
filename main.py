@@ -43,6 +43,8 @@ HIST_FILE = "history.json"
 COOKIE = os.environ.get("BILI_COOKIE", "")
 REFRESH_TOKEN = os.environ.get("BILI_REFRESH_TOKEN", "")
 CRED_KEY = os.environ.get("CRED_KEY", "")
+# 凭据重置开关：设为 1 时忽略 WebDAV 旧状态，用 Secrets 中的 BILI_COOKIE / BILI_REFRESH_TOKEN 覆盖落盘（一次性换号用）
+RESET_CREDS = os.environ.get("RESET_CREDS", "") == "1"
 URL_RAW = os.environ.get("BILI_URL", "")
 WD_URL = os.environ.get("WEBDAV_URL", "").rstrip("/")
 WD_USER = os.environ.get("WEBDAV_USER", "")
@@ -380,7 +382,14 @@ def main() -> int:
     # 1. 获取凭据：优先 WebDAV 加密状态文件，缺失则用 Secrets 引导
     store = CredStore(wd, CRED_KEY) if CRED_KEY else None
     creds = store.load() if store is not None else None
-    if creds:
+    if RESET_CREDS and COOKIE and store is not None and not DRY_RUN:
+        # 凭据重置：用 Secrets 里的新凭据覆盖 WebDAV 加密状态，避免继续用已失效的旧状态
+        creds = {"cookie": COOKIE, "refresh_token": REFRESH_TOKEN}
+        if not store.save(creds):
+            return report_and_exit(feishu, "凭据重置失败", "用 Secrets 覆盖 WebDAV 加密凭据状态时落盘失败。",
+                                   "CRED_SAVE_FAIL", 2)
+        print("[cred] 已按 RESET_CREDS 用 Secrets 覆盖 WebDAV 加密凭据状态")
+    elif creds:
         print("[cred] 已从 WebDAV 读取加密凭据状态")
     if creds is None:
         if not COOKIE:

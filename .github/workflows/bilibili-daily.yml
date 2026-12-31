@@ -64,6 +64,7 @@ jobs:
           RECENT_DAYS: ${{ vars.RECENT_DAYS || '30' }}
           PAGE_LIMIT: ${{ vars.PAGE_LIMIT || '20' }}
           INVALID_SAMPLE: ${{ vars.INVALID_SAMPLE || '10' }}
+          RESET_CREDS: ${{ vars.RESET_CREDS || '0' }}
         run: python main.py
       - name: 提交历史记录
         if: always()
