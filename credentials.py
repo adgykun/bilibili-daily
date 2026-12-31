@@ -100,10 +100,21 @@ class CredStore:
                     print("[cred] 重传旧凭据为 .bak 失败：" + (self.webdav.last_error or "未知原因"), flush=True)
                     return False
         # 3. MOVE 原子替换正式文件
-        if not self.webdav.move(self.tmp_path, self.state_path, overwrite=True):
-            print("[cred] MOVE 替换正式文件失败：" + (self.webdav.last_error or "未知原因"), flush=True)
-            return False
-        return True
+        if self.webdav.move(self.tmp_path, self.state_path, overwrite=True):
+            return True
+        print("[cred] MOVE 替换正式文件失败：" + (self.webdav.last_error or "未知原因") + "，尝试删除旧文件后重试", flush=True)
+        # 兜底一：部分 WebDAV 服务不支持覆盖已存在的目标（409），先删旧文件再 MOVE（.bak 已保留上一份）
+        self.webdav.delete(self.state_path)
+        if self.webdav.move(self.tmp_path, self.state_path, overwrite=True):
+            return True
+        print("[cred] 删除旧文件后 MOVE 仍失败：" + (self.webdav.last_error or "未知原因") + "，改用直接 PUT 覆盖", flush=True)
+        # 兜底二：把 .tmp 内容读回后直接 PUT 到正式路径
+        tmp_data = self.webdav.get(self.tmp_path)
+        if tmp_data is not None and self.webdav.put(self.state_path, tmp_data):
+            self.webdav.delete(self.tmp_path)
+            return True
+        print("[cred] 直接 PUT 覆盖也失败：" + (self.webdav.last_error or "未知原因"), flush=True)
+        return False
 
     def bootstrap(self, cookie: str, refresh_token: str) -> dict:
         """首次引导：用 Secrets 提供的内容初始化并回写。"""
