@@ -10,19 +10,19 @@
     "4663971": {
       "mid": "435236216",
       "name": "合集·欧太日常集锦",
-      "synced_at": "2026-12-31 19:06:17",
+      "synced_at": "2027-01-01 02:03:50",
       "total": 78
     },
     "4663923": {
       "mid": "435236216",
       "name": "合集·欧太模特剪辑",
-      "synced_at": "2026-12-31 19:06:17",
+      "synced_at": "2027-01-01 02:03:51",
       "total": 4
     },
     "9896728": {
       "mid": "3747566655113843",
       "name": "合集·01",
-      "synced_at": "2026-12-31 19:06:17",
+      "synced_at": "2027-01-01 02:03:51",
       "total": 22
     }
   },
@@ -1862,10 +1862,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2024-03-15",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/472e19c7c06af879e457ada0141cd0265218add8.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1920x1080",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2024-03-15_First Stop Speedway.mp4",
+      "bilibili/UP_435236216/[1080P]_2024-03-15_First Stop Speedway.xml"
+    ],
+    "backed_up_at": "2027-01-01 02:04:37",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1B1421f7xr": {
     "bvid": "BV1B1421f7xr",
@@ -1873,10 +1880,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2024-02-25",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i1.hdslb.com/bfs/archive/241a174066b5cacac41aa5d8de062824976cb4ec.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1080",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2024-02-25_[复活节] 兔宝宝的彩蛋.mp4",
+      "bilibili/UP_435236216/[1080P]_2024-02-25_[复活节] 兔宝宝的彩蛋.xml"
+    ],
+    "backed_up_at": "2027-01-01 02:05:15",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1d2421c78Y": {
     "bvid": "BV1d2421c78Y",
@@ -1884,10 +1898,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2024-02-11",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/1214059b8ab0dccf2c017e9bd79a04003ec015d8.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1920x1080",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2024-02-11_Wells for Boys.mp4",
+      "bilibili/UP_435236216/[1080P]_2024-02-11_Wells for Boys.xml"
+    ],
+    "backed_up_at": "2027-01-01 02:05:48",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1fT4m1U7Kr": {
     "bvid": "BV1fT4m1U7Kr",
@@ -1895,10 +1916,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2024-02-01",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/2edb07c50802ee66f0f50a8bdd00ab7ef8dcd034.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1920x1080",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2024-02-01_Finn Wolfhard Vancouver Short Film Festival.mp4",
+      "bilibili/UP_435236216/[1080P]_2024-02-01_Finn Wolfhard Vancouver Short Film Festival.xml"
+    ],
+    "backed_up_at": "2027-01-01 02:06:10",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1Kt4y1d76o": {
     "bvid": "BV1Kt4y1d76o",
@@ -1906,10 +1934,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2024-01-16",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/a02487d17252cdf41ee26fa6b7b1519212c8e795.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1920x1080",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2024-01-16_Quarantined Kids Presents The Scary Toy by Zachary Golinger.mp4",
+      "bilibili/UP_435236216/[1080P]_2024-01-16_Quarantined Kids Presents The Scary Toy by Zachary Golinger.xml"
+    ],
+    "backed_up_at": "2027-01-01 02:07:55",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV17i4y1B7Pb": {
     "bvid": "BV17i4y1B7Pb",
@@ -1917,10 +1952,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2024-01-13",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/81e0a93cd0b12f6effc409c30ff09df566f24cee.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1080",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2024-01-13_Introduction of Vasa Museum.mp4",
+      "bilibili/UP_435236216/[1080P]_2024-01-13_Introduction of Vasa Museum.xml"
+    ],
+    "backed_up_at": "2027-01-01 02:08:24",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1b5411B7gD": {
     "bvid": "BV1b5411B7gD",
@@ -1928,10 +1970,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2023-12-31",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i1.hdslb.com/bfs/archive/2e2c255c5e786a337f7bf58bc543a6f5deb9e2f8.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1920x1080",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2023-12-31_Jackson at IT premiere on fabulous tv.mp4",
+      "bilibili/UP_435236216/[1080P]_2023-12-31_Jackson at IT premiere on fabulous tv.xml"
+    ],
+    "backed_up_at": "2027-01-01 02:10:16",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1XQ4y1M7xV": {
     "bvid": "BV1XQ4y1M7xV",
@@ -1939,10 +1988,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2023-12-20",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i1.hdslb.com/bfs/archive/2c2f11b2ef75a04cabf8f5f644f6034bdf17a209.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1440x1080",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2023-12-20_First show on set.mp4",
+      "bilibili/UP_435236216/[1080P]_2023-12-20_First show on set.xml"
+    ],
+    "backed_up_at": "2027-01-01 02:10:39",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1Qu4y1t7ZY": {
     "bvid": "BV1Qu4y1t7ZY",
@@ -1950,10 +2006,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2023-11-11",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i2.hdslb.com/bfs/archive/9fb485c0825b3d8a02dbeddfd082c75060354103.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1440x1080",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[1080P]_2023-11-11_恐怖电影《灵偶契约2》 主演 Christopher Convery 采访.mp4",
+      "bilibili/UP_435236216/[1080P]_2023-11-11_恐怖电影《灵偶契约2》 主演 Christopher Convery 采访.xml"
+    ],
+    "backed_up_at": "2027-01-01 02:11:10",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV17QfSYtEER": {
     "bvid": "BV17QfSYtEER",
@@ -1961,10 +2024,17 @@
     "up": "UP_435236216",
     "mid": 435236216,
     "pub_date": "2025-01-27",
-    "status": "queued",
-    "season_id": "4663971",
-    "cover": "https://i0.hdslb.com/bfs/archive/b40c803773538f31c549538d1d1b31fb8a78bc7e.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 64,
+    "quality": "720P",
+    "resolution": "720x1280",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_435236216/[720P]_2025-01-27_小蛋糕🍰.mp4",
+      "bilibili/UP_435236216/[720P]_2025-01-27_小蛋糕🍰.xml"
+    ],
+    "backed_up_at": "2027-01-01 02:11:34",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1ebA5ecEsR": {
     "bvid": "BV1ebA5ecEsR",
