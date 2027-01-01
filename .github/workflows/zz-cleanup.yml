@@ -20,6 +20,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import os, re, requests, urllib.parse
+          from urllib.parse import urlsplit
           base = os.environ["WEBDAV_URL"].rstrip("/")
           auth = (os.environ["WEBDAV_USER"], os.environ["WEBDAV_PASS"])
           root = urllib.parse.quote(base + "/bilibili/", safe=":/")
@@ -29,15 +30,13 @@ jobs:
           hits = [n for n in names2 if "猫子柒" in urllib.parse.unquote(n)]
           print("total entries:", len(names2), "| maozixi hits:", hits)
           if hits:
-              from urllib.parse import urlsplit
               origin = urlsplit(base).scheme + "://" + urlsplit(base).netloc
               for href in hits:
                   url = origin + href if href.startswith("/") else origin + "/" + href
                   d = requests.delete(url, auth=auth, timeout=180)
                   print("DELETE", urllib.parse.unquote(href)[:120], "->", d.status_code)
-          # verify
           r3 = requests.request("PROPFIND", root, auth=auth, headers={"Depth": "1"}, timeout=60)
           names3 = re.findall(r"<(?:D|d):href>([^<]+)</(?:D|d):href>", r3.text)
           leftover = [n for n in names3 if "猫子柒" in urllib.parse.unquote(n)]
           print("verify leftovers:", leftover or "none")
-          PY          PY
+          PY
