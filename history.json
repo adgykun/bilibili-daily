@@ -10,19 +10,19 @@
     "4663971": {
       "mid": "435236216",
       "name": "合集·欧太日常集锦",
-      "synced_at": "2027-01-01 10:19:43",
+      "synced_at": "2027-01-01 10:51:10",
       "total": 78
     },
     "4663923": {
       "mid": "435236216",
       "name": "合集·欧太模特剪辑",
-      "synced_at": "2027-01-01 10:19:43",
+      "synced_at": "2027-01-01 10:51:10",
       "total": 4
     },
     "9896728": {
       "mid": "3747566655113843",
       "name": "合集·01",
-      "synced_at": "2027-01-01 10:19:43",
+      "synced_at": "2027-01-01 10:51:10",
       "total": 22
     }
   },
@@ -3102,10 +3102,16 @@
     "up": "UP_3747566655113843",
     "mid": 3747566655113843,
     "pub_date": "2026-12-28",
-    "status": "queued",
-    "season_id": "9896728",
-    "cover": "https://i1.hdslb.com/bfs/archive/71154f3b379eee0ab50e43bf45201e85571aa909.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 80,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_3747566655113843/[1080P]_2026-12-28_，，.xml"
+    ],
+    "backed_up_at": "2027-01-01 10:52:00",
+    "status": "ok",
+    "fail_count": 0
   },
   "BV1sT2MzYEVc": {
     "bvid": "BV1sT2MzYEVc",
@@ -3113,9 +3119,15 @@
     "up": "UP_3747566655113843",
     "mid": 3747566655113843,
     "pub_date": "2026-12-29",
-    "status": "queued",
-    "season_id": "9896728",
-    "cover": "https://i0.hdslb.com/bfs/archive/a9d107c4d76edd93b32e773e16b45943d8efba07.jpg",
-    "added_at": "2026-12-31 19:06:17"
+    "qn": 112,
+    "quality": "1080P",
+    "resolution": "1080x1920",
+    "parts": 1,
+    "files": [
+      "bilibili/UP_3747566655113843/[1080P]_2026-12-29_睡前小趣事.xml"
+    ],
+    "backed_up_at": "2027-01-01 10:54:23",
+    "status": "ok",
+    "fail_count": 0
   }
 }
