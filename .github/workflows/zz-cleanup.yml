@@ -1,0 +1,47 @@
+name: zz WebDAV cleanup (maozixi)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Delete maozixi backups from WebDAV
+        env:
+          WEBDAV_URL: ${{ secrets.WEBDAV_URL }}
+          WEBDAV_USER: ${{ secrets.WEBDAV_USER }}
+          WEBDAV_PASS: ${{ secrets.WEBDAV_PASS }}
+        run: |
+          python3 - <<'PY'
+          import os, re, requests, urllib.parse
+          base = os.environ["WEBDAV_URL"].rstrip("/")
+          auth = (os.environ["WEBDAV_USER"], os.environ["WEBDAV_PASS"])
+          target = base + "/bilibili/" + urllib.parse.quote("猫子柒来了", safe="")
+          tq = urllib.parse.quote(target, safe=":/")
+          r = requests.request("PROPFIND", tq, auth=auth, headers={"Depth": "1"}, timeout=60)
+          print("PROPFIND:", r.status_code)
+          names = re.findall(r"<(?:D|d):href>([^<]+)</(?:D|d):href>", r.text)
+          print("entries under dir:", len(names))
+          for n in names[:6]:
+              print("  ", urllib.parse.unquote(n)[:160])
+          if r.status_code in (200, 207):
+              d = requests.delete(tq, auth=auth, timeout=180)
+              print("DELETE:", d.status_code)
+          elif r.status_code == 404:
+              print("dir not found, nothing to delete")
+          else:
+              print("unexpected PROPFIND status")
+          v = requests.request("PROPFIND", tq, auth=auth, headers={"Depth": "0"}, timeout=60)
+          print("verify (expect 404):", v.status_code)
+          # 顺带确认 bilibili/ 根下没有其它猫子柒相关目录
+          r2 = requests.request("PROPFIND", base + "/bilibili/", auth=auth, headers={"Depth": "1"}, timeout=60)
+          names2 = re.findall(r"<(?:D|d):href>([^<]+)</(?:D|d):href>", r2.text)
+          leftover = [n for n in names2 if "猫子柒" in urllib.parse.unquote(n)]
+          print("bilibili/ entries:", len(names2), "| maozixi leftovers:", leftover or "none")
+          PY
