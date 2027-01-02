@@ -5,8 +5,8 @@ from main import parse_up_targets
 
 
 def test_parse_space_link():
-    r = parse_up_targets("https://space.bilibili.com/313310554")
-    assert r["mids"] == ["313310554"]
+    r = parse_up_targets("https://space.bilibili.com/123456789")
+    assert r["mids"] == ["123456789"]
     assert r["seasons"] == []
 
 
